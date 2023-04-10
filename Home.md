@@ -4,9 +4,8 @@
 
 ### 环境
 
-* PHP 7+
+* Typecho 1.2+
 * MySQL
-* Typecho 1.1+
 
 ### 安装
 
