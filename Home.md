@@ -48,8 +48,6 @@
 
 ## 页面字段
 
-![image](https://github.com/user-attachments/assets/082c0332-abc8-4b1f-b875-b5fa90256a41)
-
 ### 首页置顶
 
 是或否，如果选择是，文章在首页的第一页中置顶显示。
@@ -65,6 +63,8 @@
 > 以下内容与左侧图标有关
 
 ### 左侧图标控制
+
+![image](https://github.com/user-attachments/assets/f7f32aef-50bf-4924-9090-a8571fc213ca)
 
 ### 在左侧显示（是否显示图标）
 
