@@ -1,87 +1,69 @@
-# Jasmine 主题设置文档
+# 🎨 Jasmine 主题设置手册
 
-> 以下内容为新版主题文档，旧版主题文档：[2.x-版本设置文档](2.x-版本设置文档)
->
-> 主题中间的分类，通过设置外观中的 [显示分类数量](#显示分类数量) 控制。
->
-> 主题左侧的图标，与页面字段相关，文档： [左侧图标控制](#左侧图标控制) 。
->
-> 常见问题：[https://www.sanji.one/archives/176](https://www.sanji.one/archives/176)
+## 🛠️ 第一步：基础设置（全局设置）
 
-## 设置外观
+进入 Typecho 后台 -> 外观 -> 设置外观
 
-### 网站 Logo
+**1. Logo**
 
-填写图片URL用于网站 LOGO 显示
+```
+    设置方法：在这里粘贴你 Logo 图片的地址。
 
-### 显示分类数量
+    小建议：建议使用透明背景的图片，这样无论背景怎么变，Logo 看起来都很高级。
+```
 
-大屏设备中，控制网站顶部显示的分类数量。如果分类数量过多，将会导致换行，影响界面效果。
+**2. 顶部导航栏管理**
 
-分类显示的顺序，按照 Typecho 后台中的 `管理 - 分类` 内容，从上到下的显示。可通过拖动每一行控制先后顺序。
+```
+    显示分类数量：在大屏幕上，你想在顶部显示的分类数量
 
-### head 代码
+    避坑指南：不要设置太多（比如超过 10 个），否则导航栏会“挤到第二行”，非常影响美观。
 
-此部分内容将输出在网页的 `head` 标签中。
+    如何排序：去后台的 [管理 -> 分类] 页面，用鼠标上下拖动分类，首页的顺序就会跟着变。
+```
 
-### footer 代码
+**3. 自定义代码（高级进阶）**
 
-此部分内容将输出在网页的页脚中，可填入备案信息等内容。
+```
+    Head 代码：主要用来放“网站验证”或“自定义样式”。
 
-## 文章字段
+    Footer 代码：这里通常用来放JS或备案号。
+```
 
-### 首页置顶
+## 📝 第二步：文章美化（发布文章时设置）
 
-是或否，如果选择是，文章在首页的第一页中置顶显示。
+在写文章页面的下方，找到 **[自定义字段]** 区域
 
-## 文章类型
+**1. 首页置顶**
 
-标准：默认文章样式，建议正常文章使用此类型。
+    如果选择是，文章在首页的第一页中置顶显示。
 
-说说：类似 QQ 聊天消息样式。
+**2. 文章类型**
 
-### 文章目录
+    标准：默认文章样式，建议正常文章使用此类型。
 
-显示或隐藏
+    说说：短状态、吐槽、随笔？类似 QQ 聊天消息样式。
 
-### 缩略图
+**3. 封面图（缩略图）**
 
-文章缩略图，填写图片地址，图片像素尺寸建议 200x130。
+    操作：粘贴一张图片的链接。
 
-## 页面字段
+    小建议：图片尺寸最好接近 200 x 130，这样展示出来的效果最好。
 
-### 首页置顶
+## 📄 第三步：侧边栏图标（页面特殊设置）
 
-是或否，如果选择是，文章在首页的第一页中置顶显示。
+在写页面的下方，找到 [自定义字段] 区域
 
-### 文章目录
+    怎么开启：把“在左侧显示”勾选为“是”。
 
-显示或隐藏。
+    怎么选图标：
 
-### 缩略图
+        打开图标库 [Tabler Icons](https://tabler.io/icons)。
 
-文章缩略图，填写图片地址，图片像素尺寸建议 200x130。
+        搜到喜欢的图标（比如搜 home 是房子，搜 user 是小人）。
 
-> 以下内容与左侧图标有关
+        把图标对应的icon名称(参考下方图片选择icon名称)，填进“左侧显示内容”框里。
 
-### 左侧图标控制
+    顺序怎么换：去后台 管理 -> 独立页面，像排队一样上下拖动，左侧图标的顺序就会实时更新。
 
-![image](https://github.com/user-attachments/assets/f7f32aef-50bf-4924-9090-a8571fc213ca)
-
-### 在左侧显示（是否显示图标）
-
-控制在页面左侧栏中是否显示。
-
-### 左侧显示内容（选择图标）
-
-> 此内容只在 [在左侧显示](#在左侧显示) 字段中，选择 `是` 的情况下生效。
-
-填入字体图标名称，博客采用 [tabler icon](https://tabler.io/icons) 字体图标。
-
-例如：新建独立页面后，填入 `home` ，将在左侧显示房子图标。
-
-![image](https://github.com/user-attachments/assets/0152d249-1026-4bb1-b4cf-42d9c19bb572)
-
-### 左侧显示顺序
-
-按照 Typecho 后台中的 管理 - 页面 内容，从上到下的显示。可通过拖动每一行控制先后顺序。
+![示例](https://private-user-images.githubusercontent.com/27202776/444605700-0152d249-1026-4bb1-b4cf-42d9c19bb572.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzU4ODczNTgsIm5iZiI6MTc3NTg4NzA1OCwicGF0aCI6Ii8yNzIwMjc3Ni80NDQ2MDU3MDAtMDE1MmQyNDktMTAyNi00YmIxLWI0Y2YtNDJkOWMxOWJiNTcyLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjA0MTElMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwNDExVDA1NTczOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTVkMTI4ZjgxMzVjZTM4YzI0YmRhMGRhNzFhMzdkN2VhZjQyNzZmOTZjNDQxMTc0YTMwMWQ3MDM5MzYyNzY4MzgmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.t2Ufvetn1_EM9j0lI3LYSq-KS9inEtI6A-e70tkxWHw)
